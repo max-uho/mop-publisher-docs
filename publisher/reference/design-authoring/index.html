@@ -1,0 +1,472 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-theme="dark" data-has-toc data-has-sidebar data-astro-cid-g5ptsecz><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>Design authoring reference | MOP Documentation</title><link rel="canonical" href="https://docs.mop.group/publisher/reference/design-authoring/"/><link rel="sitemap" href="/sitemap-index.xml"/><script>try { if (localStorage.getItem('starlight-theme') === null) localStorage.setItem('starlight-theme', 'dark'); } catch {}</script><link rel="shortcut icon" href="/favicon.svg" type="image/svg+xml"/><meta name="generator" content="Astro v7.5.0"/><meta name="generator" content="Starlight v0.43.3"/><meta property="og:title" content="Design authoring reference"/><meta property="og:type" content="article"/><meta property="og:url" content="https://docs.mop.group/publisher/reference/design-authoring/"/><meta property="og:locale" content="en"/><meta property="og:description" content="Practical Publisher reference for Tailwind v4, design tokens, typography, dimensions, pagination and CSS scope."/><meta property="og:site_name" content="MOP Documentation"/><meta name="twitter:card" content="summary_large_image"/><meta name="description" content="Practical Publisher reference for Tailwind v4, design tokens, typography, dimensions, pagination and CSS scope."/><style>@font-face{font-family:"Geist Sans-1605d0bc6e3335b0";src:url("/_astro/fonts/1c1857162eee120a.woff2") format("woff2");font-display:swap;font-weight:400;font-style:normal;}@font-face{font-family:"Geist Sans-1605d0bc6e3335b0 fallback: Arial";src:local("Arial");font-display:swap;font-weight:400;font-style:normal;size-adjust:106.1012%;ascent-override:86.7097%;descent-override:20.7349%;line-gap-override:9.425%;}:root{--font-geist:"Geist Sans-1605d0bc6e3335b0","Geist Sans-1605d0bc6e3335b0 fallback: Arial",sans-serif;}</style><link rel="preload" href="/_astro/fonts/1c1857162eee120a.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:"Geist Mono-692aa39bb8ac8bd6";src:url("/_astro/fonts/fbb699363eb97cfa.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:400;font-style:normal;}@font-face{font-family:"Geist Mono-692aa39bb8ac8bd6";src:url("/_astro/fonts/ad45637c46c82e0c.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:400;font-style:italic;}@font-face{font-family:"Geist Mono-692aa39bb8ac8bd6 fallback: Arial";src:local("Arial");font-display:swap;font-weight:400;font-style:normal;size-adjust:134.5893%;ascent-override:74.6716%;descent-override:21.9185%;line-gap-override:0%;}:root{--font-geist-mono:"Geist Mono-692aa39bb8ac8bd6","Geist Mono-692aa39bb8ac8bd6 fallback: Arial",sans-serif;}</style><link rel="preload" href="/_astro/fonts/fbb699363eb97cfa.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/_astro/fonts/ad45637c46c82e0c.woff2" as="font" type="font/woff2" crossorigin><script>
+	(() => {
+		const storedTheme =
+			typeof localStorage !== 'undefined' && localStorage.getItem('starlight-theme');
+		const theme =
+			storedTheme ||
+			(window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+		document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+	})();
+</script><link rel="stylesheet" href="/_astro/print.C9eyqPGL.css" media="print"><link rel="stylesheet" href="/_astro/common.C0GVxija.css"><script type="module" src="/_astro/page.cNngjUgL.js"></script></head><body data-astro-cid-g5ptsecz><a class="sl-skip-link" href="#_top" data-astro-cid-qb7clj6f>Skip to content</a><div class="page sl-flex" data-astro-cid-yntsjkba><header class="header" data-astro-cid-yntsjkba><div class="header" data-astro-cid-by6fddyj><div class="title-wrapper sl-flex" data-astro-cid-by6fddyj><div data-astro-cid-dozfb6yi><a href="/" class="site-title sl-flex" data-astro-cid-6rvad3va><span translate="no" data-astro-cid-6rvad3va>MOP Documentation</span></a><nav class="nav-bar" data-astro-cid-w7u5orl3></nav><black-menu-button class="print:hidden" data-astro-cid-ce7grlvi="true"><button class="sl-flex md:sl-hidden" aria-expanded="false" aria-controls="starlight__sidebar" data-astro-cid-ce7grlvi><div class="hamburger" data-astro-cid-ce7grlvi><span class="bar bar-1" data-astro-cid-ce7grlvi></span><span class="bar bar-2" data-astro-cid-ce7grlvi></span></div><span class="label" data-astro-cid-ce7grlvi>Menu</span><span class="sr-only" data-astro-cid-ce7grlvi>Menu</span></button></black-menu-button><div class="mobile-nav" data-astro-cid-wtdqvjqh><div class="mobile-nav-content" data-astro-cid-wtdqvjqh><div class="mobile-nav-section" data-astro-cid-wtdqvjqh><div class="mobile-nav-label" data-astro-cid-wtdqvjqh>Menu</div><div class="mobile-nav-links" data-astro-cid-wtdqvjqh></div></div><div class="mobile-nav-section" data-astro-cid-wtdqvjqh><div class="mobile-nav-label" data-astro-cid-wtdqvjqh>Publisher</div><div class="mobile-nav-links" data-astro-cid-wtdqvjqh></div></div></div></div><script type="module">var e=class extends HTMLElement{btn=this.querySelector(`button`);constructor(){super(),this.btn.addEventListener(`click`,()=>this.toggleExpanded());let e=this.closest(`nav`);e&&e.addEventListener(`keyup`,e=>this.closeOnEscape(e)),matchMedia(`(min-width: 50em)`).addEventListener(`change`,()=>this.setExpanded(!1))}setExpanded(e){this.btn.setAttribute(`aria-expanded`,String(e)),document.body.toggleAttribute(`data-mobile-menu-expanded`,e),document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}toggleExpanded(){this.setExpanded(this.btn.getAttribute(`aria-expanded`)!==`true`)}closeOnEscape(e){e.code===`Escape`&&(this.setExpanded(!1),this.btn.focus())}};customElements.define(`black-menu-button`,e);</script></div></div><div class="sl-flex print:hidden" data-astro-cid-by6fddyj><site-search data-translations="{&quot;placeholder&quot;:&quot;Search&quot;}" data-astro-cid-b5kgnn7o="true"><button data-open-modal disabled aria-label="Search" aria-keyshortcuts="Control+K" data-astro-cid-b5kgnn7o><svg data-astro-cid-b5kgnn7o="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg><span class="sl-hidden md:sl-block" aria-hidden="true" data-astro-cid-b5kgnn7o>Search</span><kbd class="sl-hidden md:sl-flex" style="display: none" data-astro-cid-b5kgnn7o><kbd data-astro-cid-b5kgnn7o>Ctrl</kbd><kbd data-astro-cid-b5kgnn7o>K</kbd></kbd></button><dialog style="padding: 0" aria-label="Search" data-astro-cid-b5kgnn7o><div class="dialog-frame sl-flex" data-astro-cid-b5kgnn7o><button data-close-modal class="sl-flex md:sl-hidden" data-astro-cid-b5kgnn7o>Cancel</button><div class="search-container" data-astro-cid-b5kgnn7o><div id="starlight__search" data-astro-cid-b5kgnn7o></div></div></div></dialog></site-search><script>
+	(() => {
+		const openBtn = document.querySelector('button[data-open-modal]');
+		const shortcut = openBtn?.querySelector('kbd');
+		if (!openBtn || !(shortcut instanceof HTMLElement)) return;
+		const platformKey = shortcut.querySelector('kbd');
+		if (platformKey && /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+			platformKey.textContent = '⌘';
+			openBtn.setAttribute('aria-keyshortcuts', 'Meta+K');
+		}
+		shortcut.style.display = '';
+	})();
+</script><script type="module" src="/_astro/Search.astro_astro_type_script_index_0_lang.CIcUPm-U.js"></script></div><div class="sl-hidden md:sl-flex print:hidden right-group" data-astro-cid-by6fddyj><div class="sl-flex social-icons" data-astro-cid-by6fddyj></div><starlight-theme-black-select data-astro-cid-4t64jrq6="true"><button aria-label="Select theme" aria-live="polite" class="sl-flex button" title="Select theme" data-variant="ghost" data-astro-cid-4t64jrq6><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-4.5" data-astro-cid-4t64jrq6><path stroke="none" d="M0 0h24v24H0z" fill="none" data-astro-cid-4t64jrq6></path><path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" data-astro-cid-4t64jrq6></path><path d="M12 3l0 18" data-astro-cid-4t64jrq6></path><path d="M12 9l4.65 -4.65" data-astro-cid-4t64jrq6></path><path d="M12 14.3l7.37 -7.37" data-astro-cid-4t64jrq6></path><path d="M12 19.6l8.85 -8.85" data-astro-cid-4t64jrq6></path></svg><span class="sr-only" data-astro-cid-4t64jrq6>Toggle theme</span></button></starlight-theme-black-select><script type="module">var e=`starlight-theme`;function t(e){return e===`auto`||e===`dark`||e===`light`?e:`auto`}function n(){return t(typeof localStorage<`u`&&localStorage.getItem(e))}function r(t){typeof localStorage<`u`&&localStorage.setItem(e,t===`light`||t===`dark`?t:``)}function i(){return matchMedia(`(prefers-color-scheme: light)`).matches?`light`:`dark`}function a(e){document.querySelectorAll(`starlight-theme-select select`).forEach(t=>{t.value=e}),document.documentElement.dataset.theme=e===`auto`?i():e,r(e)}matchMedia(`(prefers-color-scheme: light)`).addEventListener(`change`,()=>{n()===`auto`&&a(`auto`)}),customElements.define(`starlight-theme-black-select`,class extends HTMLElement{constructor(){super(),a(n());let e=this.querySelector(`button`);e?.addEventListener(`click`,()=>{let n=t(document.documentElement.dataset.theme),r=n===`dark`?`light`:n===`light`?`dark`:`auto`;a(r),e?.setAttribute(`aria-label`,`${r} theme`)})}});</script><script type="module">var e=class extends HTMLElement{constructor(){super();let e=this.querySelector(`select`);e&&(e.addEventListener(`change`,e=>{e.currentTarget instanceof HTMLSelectElement&&(window.location.pathname=e.currentTarget.value)}),window.addEventListener(`pageshow`,t=>{if(!t.persisted)return;let n=e.querySelector(`option[selected]`)?.index;n!==e.selectedIndex&&(e.selectedIndex=n??0)}))}};customElements.define(`starlight-lang-select`,e);</script></div></div></header><nav class="sidebar print:hidden" aria-label="Main" data-astro-cid-yntsjkba><script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script><sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-yntsjkba="true"><div class="sidebar-content sl-flex" data-astro-cid-yntsjkba><sl-sidebar-state-persist data-hash="1iyo4xa" data-astro-cid-ipdry5cl="true"><script aria-hidden="true">
+		(() => {
+			try {
+				if (!matchMedia('(min-width: 50em)').matches) return;
+				/** @type {HTMLElement | null} */
+				const target = document.querySelector('sl-sidebar-state-persist');
+				const state = JSON.parse(sessionStorage.getItem('sl-sidebar-state') || '0');
+				if (!target || !state || target.dataset.hash !== state.hash) return;
+				window._starlightScrollRestore = state.scroll;
+				customElements.define(
+					'sl-sidebar-restore',
+					class SidebarRestore extends HTMLElement {
+						connectedCallback() {
+							try {
+								const idx = parseInt(this.dataset.index || '');
+								const details = this.closest('details');
+								if (details && typeof state.open[idx] === 'boolean') details.open = state.open[idx];
+							} catch {}
+						}
+					}
+				);
+			} catch {}
+		})();
+	</script><ul class="top-level" data-astro-cid-epfkn2hl><li data-astro-cid-epfkn2hl><a href="/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Documentation home</a></li><li class="container-sidebar-entry " data-astro-cid-epfkn2hl><div class="entry-title" data-astro-cid-epfkn2hl>Publisher</div><div class="container-group-link" data-astro-cid-epfkn2hl><ul data-astro-cid-epfkn2hl><li class="container-sidebar-entry " data-astro-cid-epfkn2hl><div class="entry-title" data-astro-cid-epfkn2hl>Learn</div><div class="container-group-link" data-astro-cid-epfkn2hl><ul data-astro-cid-epfkn2hl><li data-astro-cid-epfkn2hl><a href="/publisher/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Getting started</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/getting-started/workspace/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>The workspace</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/designing-a-publication/publication-structure/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Documents, pages and elements</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/designing-a-publication/pages-and-spreads/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Pages and spreads</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/designing-a-publication/layout-choices/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Choose a layout</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/designing-a-publication/frames-and-composition/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Frames and composition</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/building-a-design-system/design-tokens/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Design tokens</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/building-a-design-system/reusable-components/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Reusable components</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/working-with-content/content-and-design/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Separate content and design</a></li></ul></div></li><li class="container-sidebar-entry " data-astro-cid-epfkn2hl><div class="entry-title" data-astro-cid-epfkn2hl>How to</div><div class="container-group-link" data-astro-cid-epfkn2hl><ul data-astro-cid-epfkn2hl><li data-astro-cid-epfkn2hl><a href="/publisher/getting-started/installation/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Install Publisher</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/building-a-design-system/publication-templates/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Start from a template</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/production/export-pdf/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Export a PDF</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/how-to/inner-page-height/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Find usable page height</a></li></ul></div></li><li class="container-sidebar-entry " data-astro-cid-epfkn2hl><div class="entry-title" data-astro-cid-epfkn2hl>Reference</div><div class="container-group-link" data-astro-cid-epfkn2hl><ul data-astro-cid-epfkn2hl><li data-astro-cid-epfkn2hl><a href="/publisher/reference/page-geometry/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Page geometry variables and utilities</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/reference/design-authoring/" aria-current="page" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Design authoring reference</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/advanced/page-furniture/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Page numbers and running matter</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/reference/keyboard-shortcuts/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Keyboard shortcuts</a></li><li data-astro-cid-epfkn2hl><a href="/publisher/reference/creative-workspace/" aria-current="false" class="entry-link" data-astro-cid-epfkn2hl><span class="entry-link-inner" data-astro-cid-epfkn2hl></span>Creative workspace</a></li></ul></div></li></ul></div></li></ul><script aria-hidden="true">
+		(() => {
+			const scroller = document.getElementById('starlight__sidebar');
+			if (!window._starlightScrollRestore || !scroller) return;
+			scroller.scrollTop = window._starlightScrollRestore;
+			delete window._starlightScrollRestore;
+		})();
+	</script></sl-sidebar-state-persist></div></sl-sidebar-pane></nav><div class="main-frame" data-astro-cid-yntsjkba><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex" data-astro-cid-lrzkfocr><aside class="right-sidebar-container print:hidden" data-astro-cid-lrzkfocr><div class="right-sidebar" data-astro-cid-lrzkfocr><div class="lg:sl-hidden" data-astro-cid-qok35upx><mobile-starlight-toc data-min-h="2" data-max-h="3" data-astro-cid-66cqc7ze="true"><nav aria-labelledby="starlight__on-this-page--mobile" data-astro-cid-66cqc7ze><details id="starlight__mobile-toc" data-astro-cid-66cqc7ze><summary id="starlight__on-this-page--mobile" class="sl-flex" data-astro-cid-66cqc7ze><span class="toggle sl-flex" data-astro-cid-66cqc7ze>On this page<svg class="caret" data-astro-cid-66cqc7ze="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;" data-astro-cid-hkc32dio><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current" data-astro-cid-66cqc7ze></span></summary><div class="dropdown" data-astro-cid-66cqc7ze><ul class="isMobile" style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#tailwind-v4-in-a-publication" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Tailwind v4 in a publication</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#design-tokens-and-theme-namespaces" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Design tokens and theme namespaces</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#typography-and-custom-utilities" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Typography and custom utilities</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#dimensions-and-constraints" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Dimensions and constraints</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#pagination-flow-page-and-spread" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Pagination: Flow, Page and Spread</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#liquid-structured-content-and-scope" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Liquid, structured content and scope</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#component-property-types-exposures-and-bindings" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Component property types, exposures and bindings</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#scoped-css-ownership" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Scoped CSS ownership</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#search-terms" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Search terms</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block" data-astro-cid-qok35upx><div class="sl-container" data-astro-cid-qok35upx><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul style="--depth: 0;" data-astro-cid-jugkfwgx><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#_top" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Overview</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#tailwind-v4-in-a-publication" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Tailwind v4 in a publication</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#design-tokens-and-theme-namespaces" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Design tokens and theme namespaces</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#typography-and-custom-utilities" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Typography and custom utilities</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#dimensions-and-constraints" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Dimensions and constraints</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#pagination-flow-page-and-spread" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Pagination: Flow, Page and Spread</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#liquid-structured-content-and-scope" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Liquid, structured content and scope</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#component-property-types-exposures-and-bindings" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Component property types, exposures and bindings</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#scoped-css-ownership" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Scoped CSS ownership</span></a></li><li style="--depth: 0;" data-astro-cid-jugkfwgx><a href="#search-terms" style="--depth: 0;" data-astro-cid-jugkfwgx><span style="--depth: 0;" data-astro-cid-jugkfwgx>Search terms</span></a></li></ul></nav></starlight-toc><script type="module" src="/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane" data-astro-cid-lrzkfocr><main data-pagefind-body lang="en" dir="ltr" data-astro-cid-g5ptsecz><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="page-title" data-astro-cid-rbtcva32><div class="page-title-header" data-astro-cid-rbtcva32><h1 id="_top" data-astro-cid-rbtcva32>Design authoring reference</h1><div class="docs-nav" data-astro-cid-rbtcva32><div class="markdown-actions" data-astro-cid-4eogccng><button class="copy-page-action" data-content="---
+title: Design authoring reference
+description: Practical Publisher reference for Tailwind v4, design tokens, typography, dimensions, pagination and CSS scope.
+---
+
+Use this page when you need exact CSS and Tailwind vocabulary. It covers the shared document model and authoring behavior; for direct page size, margin, spread, column and baseline variables, use the [page geometry reference](/reference/page-geometry/).
+
+These references describe the supported authoring vocabulary. Check changes in the Preview and final PDF, especially when combining CSS, Tailwind utilities and managed design values.
+
+## Tailwind v4 in a publication
+
+Publisher compiles authored Tailwind CSS and classes in the composed publication. When the stylesheet imports all of Tailwind, Publisher keeps that import. When it imports only selected Tailwind layers—or has no Tailwind import—Publisher supplies the missing theme, preflight and utilities layers. Authored CSS remains later in the stylesheet and can override utilities through the ordinary cascade.
+
+Use complete utility names in the authored class attribute. Examples include `grid`, `grid-cols-2`, `gap-4`, `font-body`, `text-ink`, `w-page-inner` and `h-page-inner`. The last two are Publisher-specific page-context utilities; they need Publisher's resolved page variables and do not size an ordinary browser page.
+
+| Purpose | Examples | Notes |
+| --- | --- | --- |
+| Layout | `grid`, `flex`, `grid-cols-2` | Arrange content inside the current element. |
+| Spacing | `gap-4`, `mt-6`, `px-4` | Tailwind spacing follows its active theme scale. |
+| Type and colour | `font-body`, `text-ink`, `text-sm` | Theme token namespaces can add project-specific utilities. |
+| Page context | `w-page-inner`, `h-page-inner`, `page-grid-columns` | Use only where Publisher resolves a page or spread context. |
+
+Utilities may be applied in HTML with `class` or in stylesheet rules with `@apply`:
+
+```css
+.project-card {
+  @apply grid grid-cols-2 gap-4;
+}
+```
+
+Publisher's page-specific utility mappings and supported geometry units are listed in [Page geometry variables and utilities](/reference/page-geometry/#tailwind-utilities).
+
+## Design tokens and theme namespaces
+
+Design tokens can be colours, dimensions, integers, decimals, font families, strings or references to other tokens. Names and optional namespaces are lowercase identifiers separated by hyphens. A reference token points to another token by stable ID; the generated CSS references the target variable.
+
+| Token namespace | CSS variable | Tailwind example |
+| --- | --- | --- |
+| `color` + `ink` | `--color-ink` | `text-ink`, `bg-ink` |
+| `font` + `body` | `--font-body` | `font-body` |
+| `spacing` + `baseline` | `--spacing-baseline` | `gap-baseline`, `mt-baseline` |
+| no namespace + `baseline` | `--baseline` | Use in authored CSS with `var(--baseline)` |
+
+For example, colour and type namespace values participate in Tailwind's theme:
+
+```css
+@theme static {
+  --color-ink: #26322f;
+  --color-moss: #49634f;
+  --font-body: &quot;Inter&quot;, sans-serif;
+}
+
+:root {
+  --baseline: 4mm;
+}
+```
+
+Publisher's token compiler emits namespaced values in `@theme static` and unnamespaced values in `:root`. It validates duplicate IDs/names, units, CSS colours and reference cycles. A reference to `gutter` can be used as `var(--gutter)` or as a Tailwind theme value when its namespace maps to a Tailwind namespace.
+
+## Typography and custom utilities
+
+Set a type system around roles: reading text, heading levels, standfirst, captions and folios. Use CSS declarations or Tailwind utilities for font family, size, line-height, measure, tracking, alignment and colour. A baseline is a spacing interval; a baseline grid helps repeated text and page furniture align, but line-height still needs to suit the typeface and measure.
+
+This custom utility defines an exponential size step and rounds line-height up to a shared baseline. It is authored CSS, not a built-in Publisher utility:
+
+```css
+:root {
+  --base-size: 9pt;
+  --type-ratio: 1.2;
+  --baseline: 4mm;
+}
+
+@utility type-step-* {
+  --step: --value(integer, [number]);
+  font-size: calc(var(--base-size) * pow(var(--type-ratio), var(--step)));
+  line-height: round(up, 1em, var(--baseline));
+}
+```
+
+Then use `type-step-0` for body text, `type-step-3` for section headings, and other steps for roles in the same scale. Check the CSS result and the PDF after changing the ratio or baseline. `@apply` can use utilities in authored style rules.
+
+Managed typography is a second authoring surface: a managed font or text value on a component main can be inherited by its rendered descendants, while an instance can override that value. Authored CSS, Tailwind classes and managed values have distinct ownership; use the [scoped CSS section](#scoped-css-ownership) to decide where a rule belongs.
+
+## Dimensions and constraints
+
+Use CSS lengths to express physical print geometry and relationships. Publisher's design token compiler accepts `px`, `pt`, `pc`, `mm`, `cm`, `in`, `Q`, `em`, `rem`, `%`, `vw` and `vh` for dimension tokens. Page geometry outputs use resolved CSS pixels; `1in` is `96px`. See [Page geometry: units and limitations](/reference/page-geometry/#units-and-limitations) for `@page size` limits and page-context rules.
+
+| Dimension intent | CSS pattern | Design question |
+| --- | --- | --- |
+| Fixed measure | `width: 110mm;` | Should this column remain the same physical width? |
+| Content-led size | `height: auto;` | Should the box follow its text or image content? |
+| Parent-led size | `width: 100%;` or `height: 100%;` | Is the parent providing a definite available dimension? |
+| Bounded size | `max-width: 110mm;` | Should it grow up to a measure but remain flexible below it? |
+| Page-context size | `height: var(--mop-page-inner-height);` | Should it match the usable physical page area? |
+
+In the visual vocabulary, **Fixed** retains a declared dimension, **Hug** follows the content, and **Fill** uses space offered by the parent. Fill needs an available parent size; a percentage cannot create a definite size by itself. Constraints and parent-owned Grid placement control how a child relates to its container. They do not replace page pagination.
+
+## Pagination: Flow, Page and Spread
+
+Pagination and layout are separate decisions:
+
+| Mode | Surface | Use for |
+| --- | --- | --- |
+| **Flow** | Ordinary CSS pagination | Essays and content whose length can change. |
+| **Page** | An explicit page unit with a named page type | A designed page that should begin as a page. |
+| **Spread** | A continuous two-page composition | An image, plan or diagram that must relate across the fold. |
+
+Example page rules for a landscape plate and a portrait reading page:
+
+```css
+@page {
+  size: A4 portrait;
+  margin: 15mm;
+}
+
+@page plate {
+  size: A4 landscape;
+  margin: 15mm;
+  --mop-columns: 12;
+  --mop-column-gap: 3mm;
+}
+
+.plate-page {
+  page: plate;
+}
+```
+
+Named page context affects the page geometry variables inside the assigned content. The physical page selectors `:first`, `:left` and `:right` are resolved after pagination; their parity-specific overrides are not reflected in page-context variables. Nested explicit Page/Spread composition is rendered as flow content and reports a warning. A spread still exports as two physical pages. Inspect page order and fold alignment in the PDF.
+
+For page numbers, running matter, generated contents and linked page references, see [Page numbers, running matter and cross-references](/advanced/page-furniture/).
+
+## Liquid, structured content and scope
+
+Liquid can place values, branch on them and repeat structured content. Property values are available by name inside a component template. A Markdown collection is exposed as `file.chapters`, with each item including a title and converted HTML:
+
+```liquid
+{% for chapter in file.chapters %}
+  <article id=&quot;chapter-{{ forloop.index }}&quot;>
+    <h1>{{ chapter.title | escape }}</h1>
+    {{ chapter.html | raw }}
+  </article>
+{% endfor %}
+```
+
+Use `escape` for text values. `raw` emits markup as markup; reserve it for known HTML such as the adapter-converted `chapter.html`, not arbitrary external strings. `forloop.index` starts at 1. A component's main supplies shared template and property defaults; an instance supplies its values, bindings, slots and local overrides. Use a binding only when a value should come from the current content context or the document root rather than being typed into every instance.
+
+## Component property types, exposures and bindings
+
+A component property declares a named value on a main. Its `kind` selects the value shape and editor. The supported serialized kinds are `text`, `multiline`, `number`, `boolean`, `binding`, `localized`, `asset`, `richText`, `select`, `multiSelect` and `color`:
+
+```json
+{
+  &quot;name&quot;: &quot;summary&quot;,
+  &quot;label&quot;: &quot;Project summary&quot;,
+  &quot;kind&quot;: &quot;multiline&quot;,
+  &quot;defaultValue&quot;: &quot;A sheltered place along the western path.&quot;
+}
+```
+
+Use `text` for a short value and `multiline` for a longer plain-text value. `richText` stores markup; `asset` identifies a registered asset; `select` and `multiSelect` use option values; `localized` stores a map from language codes to strings; `binding` stores a data path. `number`, `boolean` and `color` store their corresponding values. A property can also set `authorVisible` to `false` when authors should not edit it at each placement. Keep an authored default on the main so the component remains meaningful before an instance is customized.
+
+An exposed property projects a nested authored element value onto the main's property surface. The source element must have a stable `id`; the `property` names the projected value:
+
+```json
+{
+  &quot;name&quot;: &quot;heading&quot;,
+  &quot;source&quot;: { &quot;element&quot;: &quot;project-title&quot;, &quot;property&quot;: &quot;text&quot; }
+}
+```
+
+The identifier `project-title` must match an element in the main's Liquid template, for example `<h2 id=&quot;project-title&quot;>…</h2>`. This projection does not create a second stored value; it makes the nested value addressable through the main. Use component property declarations for template values such as `{{ title }}` and an exposed property when the value belongs directly to a nested HTML element.
+
+A binding stores a scope and a sequence of path segments. `current` reads from the current repeated item; `root` reads from the document-level data object:
+
+```json
+{
+  &quot;title&quot;: { &quot;scope&quot;: &quot;current&quot;, &quot;path&quot;: [&quot;title&quot;] },
+  &quot;place&quot;: { &quot;scope&quot;: &quot;root&quot;, &quot;path&quot;: [&quot;projects&quot;, &quot;inlet&quot;, &quot;place&quot;] }
+}
+```
+
+These are JSON values for a component placement's property bindings. A binding resolves data at composition time; it does not turn the source into editable copy. When a placed instance has a local value for a property, that value overrides the main default for that placement. Reset the instance value to resume following the main.
+
+CSS scope follows the selected authoring owner: global publication CSS, component-main CSS, ordinary element CSS, or one instance occurrence. Publisher keeps these as separate sources and scopes component styles to avoid leaking into sibling instances. Edit a rule in the narrowest source that should own it; put a repeated system-wide rule in the global stylesheet and a component-specific rule beside that main. See [Content and design](/working-with-content/content-and-design/) and the [scoped CSS reference](#scoped-css-ownership).
+
+## Scoped CSS ownership
+
+| Style source | Scope | Example use |
+| --- | --- | --- |
+| Publication stylesheet | Entire publication | `@page`, type scale, shared page rules |
+| Main component CSS | Every instance of that component | Project-note title and spacing |
+| Ordinary element CSS | One authored element and its descendants | One particular pull quote |
+| Instance CSS | One placed occurrence | One project note with a local exception |
+
+Publisher stores contextual CSS separately from the publication stylesheet. Editing a selected element's CSS does not change its HTML source or a sibling's style. Component scope boundaries prevent a main's declarations from leaking into nested components or adjacent instances. For a rule expected to follow an instance, edit that instance's styling context; for a rule expected to travel with every use, edit the main.
+
+## Search terms
+
+Search `Tailwind v4`, `@theme static`, `--color-ink`, `font-body`, `type-step-*`, `h-page-inner`, **Fixed**, **Hug**, **Fill**, **Flow**, **Page**, **Spread**, `forloop.index`, `file.chapters`, `chapter.html | raw`, `property_multiline`, `exposedProperties`, `scope: current`, **scoped CSS**, or **instance override**. For every Publisher-specific page variable and utility, use the [page geometry reference](/reference/page-geometry/)." data-astro-cid-4eogccng><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-astro-cid-4eogccng><rect width="14" height="14" x="8" y="8" rx="2" ry="2" data-astro-cid-4eogccng></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" data-astro-cid-4eogccng></path></svg><span data-astro-cid-4eogccng>Copy page</span></button></div><script type="module">function e(){document.querySelectorAll(`.copy-page-action`).forEach(e=>{e.addEventListener(`click`,async()=>{let t=e,n=t.dataset.content;if(!n)return;await navigator.clipboard.writeText(n);let r=t.innerHTML;t.innerHTML=`
+            
+<svg
+ xmlns="http://www.w3.org/2000/svg"
+ width="15"
+ height="15"
+ viewBox="0 0 24 24"
+ fill="none"
+ stroke="currentColor"
+ stroke-width="2"
+ stroke-linecap="round"
+ stroke-linejoin="round"
+>
+ <polyline points="20 6 9 17 4 12"/>
+</svg>
+
+            <span>Copy page</span>
+            `,setTimeout(()=>{t.innerHTML=r},2e3)})}),document.querySelectorAll(`.markdown-actions-dropdown`).forEach(e=>{let t=e.querySelector(`.markdown-actions-trigger`),n=e.querySelector(`.markdown-actions-menu`);t&&n&&(t.addEventListener(`click`,e=>{e.stopPropagation();let r=n.classList.contains(`open`);n.classList.toggle(`open`),t.setAttribute(`aria-expanded`,String(!r))}),document.addEventListener(`click`,()=>{n.classList.remove(`open`),t.setAttribute(`aria-expanded`,`false`)}),document.addEventListener(`keydown`,e=>{e.key===`Escape`&&(n.classList.remove(`open`),t.setAttribute(`aria-expanded`,`false`))}))})}e(),document.addEventListener(`astro:after-swap`,e);</script><div class="nav-buttons" data-astro-cid-rbtcva32><a href="/publisher/reference/page-geometry/" aria-label="Previous page" data-astro-cid-rbtcva32><svg data-astro-cid-rbtcva32="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg></a><a href="/publisher/advanced/page-furniture/" aria-label="Next page" data-astro-cid-rbtcva32><svg data-astro-cid-rbtcva32="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg></a></div></div></div><p class="page-description" data-astro-cid-rbtcva32>Practical Publisher reference for Tailwind v4, design tokens, typography, dimensions, pagination and CSS scope.</p></div></div></div><div class="content-panel" data-astro-cid-a7po4psb><div class="sl-container" data-astro-cid-a7po4psb><div class="sl-markdown-content"><p>Use this page when you need exact CSS and Tailwind vocabulary. It covers the shared document model and authoring behavior; for direct page size, margin, spread, column and baseline variables, use the <a href="/publisher/reference/page-geometry/">page geometry reference</a>.</p>
+<p>These references describe the supported authoring vocabulary. Check changes in the Preview and final PDF, especially when combining CSS, Tailwind utilities and managed design values.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="tailwind-v4-in-a-publication">Tailwind v4 in a publication</h2><a class="sl-anchor-link" href="#tailwind-v4-in-a-publication"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Tailwind v4 in a publication”</span></a></div>
+<p>Publisher compiles authored Tailwind CSS and classes in the composed publication. When the stylesheet imports all of Tailwind, Publisher keeps that import. When it imports only selected Tailwind layers—or has no Tailwind import—Publisher supplies the missing theme, preflight and utilities layers. Authored CSS remains later in the stylesheet and can override utilities through the ordinary cascade.</p>
+<p>Use complete utility names in the authored class attribute. Examples include <code dir="auto">grid</code>, <code dir="auto">grid-cols-2</code>, <code dir="auto">gap-4</code>, <code dir="auto">font-body</code>, <code dir="auto">text-ink</code>, <code dir="auto">w-page-inner</code> and <code dir="auto">h-page-inner</code>. The last two are Publisher-specific page-context utilities; they need Publisher’s resolved page variables and do not size an ordinary browser page.</p>
+<table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Examples</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Layout</td>
+<td><code dir="auto">grid</code>, <code dir="auto">flex</code>, <code dir="auto">grid-cols-2</code></td>
+<td>Arrange content inside the current element.</td>
+</tr>
+<tr>
+<td>Spacing</td>
+<td><code dir="auto">gap-4</code>, <code dir="auto">mt-6</code>, <code dir="auto">px-4</code></td>
+<td>Tailwind spacing follows its active theme scale.</td>
+</tr>
+<tr>
+<td>Type and colour</td>
+<td><code dir="auto">font-body</code>, <code dir="auto">text-ink</code>, <code dir="auto">text-sm</code></td>
+<td>Theme token namespaces can add project-specific utilities.</td>
+</tr>
+<tr>
+<td>Page context</td>
+<td><code dir="auto">w-page-inner</code>, <code dir="auto">h-page-inner</code>, <code dir="auto">page-grid-columns</code></td>
+<td>Use only where Publisher resolves a page or spread context.</td>
+</tr>
+</tbody>
+</table>
+<p>Utilities may be applied in HTML with <code dir="auto">class</code> or in stylesheet rules with <code dir="auto">@apply</code>:</p>
+<div class="expressive-code"><link rel="stylesheet" href="/_astro/ec.0dixj.css"><script type="module" src="/_astro/ec.0vx5m.js"></script><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="css"><code><div class="ec-line"><div class="code"><span style="--0:#FFC799;--1:#0550AE">.project-card</span><span style="--0:#FFFFFF;--1:#1F2328"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#A0A0A0;--1:#CA212D">@apply</span><span style="--0:#FFFFFF;--1:#1F2328"> grid grid-cols-2 gap-4;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code=".project-card {  @apply grid grid-cols-2 gap-4;}"><div></div></button></div></figure></div>
+<p>Publisher’s page-specific utility mappings and supported geometry units are listed in <a href="/publisher/reference/page-geometry/#tailwind-utilities">Page geometry variables and utilities</a>.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="design-tokens-and-theme-namespaces">Design tokens and theme namespaces</h2><a class="sl-anchor-link" href="#design-tokens-and-theme-namespaces"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Design tokens and theme namespaces”</span></a></div>
+<p>Design tokens can be colours, dimensions, integers, decimals, font families, strings or references to other tokens. Names and optional namespaces are lowercase identifiers separated by hyphens. A reference token points to another token by stable ID; the generated CSS references the target variable.</p>
+<table>
+<thead>
+<tr>
+<th>Token namespace</th>
+<th>CSS variable</th>
+<th>Tailwind example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code dir="auto">color</code> + <code dir="auto">ink</code></td>
+<td><code dir="auto">--color-ink</code></td>
+<td><code dir="auto">text-ink</code>, <code dir="auto">bg-ink</code></td>
+</tr>
+<tr>
+<td><code dir="auto">font</code> + <code dir="auto">body</code></td>
+<td><code dir="auto">--font-body</code></td>
+<td><code dir="auto">font-body</code></td>
+</tr>
+<tr>
+<td><code dir="auto">spacing</code> + <code dir="auto">baseline</code></td>
+<td><code dir="auto">--spacing-baseline</code></td>
+<td><code dir="auto">gap-baseline</code>, <code dir="auto">mt-baseline</code></td>
+</tr>
+<tr>
+<td>no namespace + <code dir="auto">baseline</code></td>
+<td><code dir="auto">--baseline</code></td>
+<td>Use in authored CSS with <code dir="auto">var(--baseline)</code></td>
+</tr>
+</tbody>
+</table>
+<p>For example, colour and type namespace values participate in Tailwind’s theme:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="css"><code><div class="ec-line"><div class="code"><span style="--0:#A0A0A0;--1:#CA212D">@theme</span><span style="--0:#FFFFFF;--1:#1F2328"> static {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#953800">--color-ink</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#A0A0A0;--1:#0550AE">#26322f</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#953800">--color-moss</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#A0A0A0;--1:#0550AE">#49634f</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#953800">--font-body</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#99FFE4;--1:#0A3069">"Inter"</span><span style="--0:#A0A0A0;--1:#1F2328">, </span><span style="--0:#FFC799;--1:#0550AE">sans-serif</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div><div class="ec-line"><div class="code">
+</div></div><div class="ec-line"><div class="code"><span style="--0:#A0A0A0;--1:#0550AE">:root</span><span style="--0:#FFFFFF;--1:#1F2328"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#953800">--baseline</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">4</span><span style="--0:#FFC799;--1:#CA212D">mm</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="@theme static {  --color-ink: #26322f;  --color-moss: #49634f;  --font-body: &quot;Inter&quot;, sans-serif;}:root {  --baseline: 4mm;}"><div></div></button></div></figure></div>
+<p>Publisher’s token compiler emits namespaced values in <code dir="auto">@theme static</code> and unnamespaced values in <code dir="auto">:root</code>. It validates duplicate IDs/names, units, CSS colours and reference cycles. A reference to <code dir="auto">gutter</code> can be used as <code dir="auto">var(--gutter)</code> or as a Tailwind theme value when its namespace maps to a Tailwind namespace.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="typography-and-custom-utilities">Typography and custom utilities</h2><a class="sl-anchor-link" href="#typography-and-custom-utilities"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Typography and custom utilities”</span></a></div>
+<p>Set a type system around roles: reading text, heading levels, standfirst, captions and folios. Use CSS declarations or Tailwind utilities for font family, size, line-height, measure, tracking, alignment and colour. A baseline is a spacing interval; a baseline grid helps repeated text and page furniture align, but line-height still needs to suit the typeface and measure.</p>
+<p>This custom utility defines an exponential size step and rounds line-height up to a shared baseline. It is authored CSS, not a built-in Publisher utility:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="css"><code><div class="ec-line"><div class="code"><span style="--0:#A0A0A0;--1:#0550AE">:root</span><span style="--0:#FFFFFF;--1:#1F2328"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#953800">--base-size</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">9</span><span style="--0:#FFC799;--1:#CA212D">pt</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#953800">--type-ratio</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">1.2</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#953800">--baseline</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">4</span><span style="--0:#FFC799;--1:#CA212D">mm</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div><div class="ec-line"><div class="code">
+</div></div><div class="ec-line"><div class="code"><span style="--0:#A0A0A0;--1:#CA212D">@utility</span><span style="--0:#FFFFFF;--1:#1F2328"> type-step-* {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#953800">--step</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">--value</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">(integer, [number])</span><span style="--0:#FFFFFF">;</span></span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#0550AE">font-size</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">calc</span><span style="--0:#A0A0A0;--1:#1F2328">(</span><span style="--0:#FFC799;--1:#0550AE">var</span><span style="--0:#A0A0A0;--1:#1F2328">(</span><span style="--0:#FFFFFF;--1:#953800">--base-size</span><span style="--0:#A0A0A0;--1:#1F2328">) </span><span style="--0:#A0A0A0;--1:#CA212D">*</span><span style="--0:#A0A0A0;--1:#1F2328"> </span><span style="--0:#FFC799;--1:#0550AE">pow</span><span style="--0:#A0A0A0;--1:#1F2328">(</span><span style="--0:#FFC799;--1:#0550AE">var</span><span style="--0:#A0A0A0;--1:#1F2328">(</span><span style="--0:#FFFFFF;--1:#953800">--type-ratio</span><span style="--0:#A0A0A0;--1:#1F2328">), </span><span style="--0:#FFC799;--1:#0550AE">var</span><span style="--0:#A0A0A0;--1:#1F2328">(</span><span style="--0:#FFFFFF;--1:#953800">--step</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">)))</span><span style="--0:#FFFFFF">;</span></span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#0550AE">line-height</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">round</span><span style="--0:#A0A0A0;--1:#1F2328">(up, </span><span style="--0:#FFC799;--1:#0550AE">1</span><span style="--0:#FFC799;--1:#CA212D">em</span><span style="--0:#A0A0A0;--1:#1F2328">, </span><span style="--0:#FFC799;--1:#0550AE">var</span><span style="--0:#A0A0A0;--1:#1F2328">(</span><span style="--0:#FFFFFF;--1:#953800">--baseline</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">)</span><span style="--0:#FFFFFF">);</span></span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code=":root {  --base-size: 9pt;  --type-ratio: 1.2;  --baseline: 4mm;}@utility type-step-* {  --step: --value(integer, [number]);  font-size: calc(var(--base-size) * pow(var(--type-ratio), var(--step)));  line-height: round(up, 1em, var(--baseline));}"><div></div></button></div></figure></div>
+<p>Then use <code dir="auto">type-step-0</code> for body text, <code dir="auto">type-step-3</code> for section headings, and other steps for roles in the same scale. Check the CSS result and the PDF after changing the ratio or baseline. <code dir="auto">@apply</code> can use utilities in authored style rules.</p>
+<p>Managed typography is a second authoring surface: a managed font or text value on a component main can be inherited by its rendered descendants, while an instance can override that value. Authored CSS, Tailwind classes and managed values have distinct ownership; use the <a href="#scoped-css-ownership">scoped CSS section</a> to decide where a rule belongs.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="dimensions-and-constraints">Dimensions and constraints</h2><a class="sl-anchor-link" href="#dimensions-and-constraints"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Dimensions and constraints”</span></a></div>
+<p>Use CSS lengths to express physical print geometry and relationships. Publisher’s design token compiler accepts <code dir="auto">px</code>, <code dir="auto">pt</code>, <code dir="auto">pc</code>, <code dir="auto">mm</code>, <code dir="auto">cm</code>, <code dir="auto">in</code>, <code dir="auto">Q</code>, <code dir="auto">em</code>, <code dir="auto">rem</code>, <code dir="auto">%</code>, <code dir="auto">vw</code> and <code dir="auto">vh</code> for dimension tokens. Page geometry outputs use resolved CSS pixels; <code dir="auto">1in</code> is <code dir="auto">96px</code>. See <a href="/publisher/reference/page-geometry/#units-and-limitations">Page geometry: units and limitations</a> for <code dir="auto">@page size</code> limits and page-context rules.</p>
+<table>
+<thead>
+<tr>
+<th>Dimension intent</th>
+<th>CSS pattern</th>
+<th>Design question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fixed measure</td>
+<td><code dir="auto">width: 110mm;</code></td>
+<td>Should this column remain the same physical width?</td>
+</tr>
+<tr>
+<td>Content-led size</td>
+<td><code dir="auto">height: auto;</code></td>
+<td>Should the box follow its text or image content?</td>
+</tr>
+<tr>
+<td>Parent-led size</td>
+<td><code dir="auto">width: 100%;</code> or <code dir="auto">height: 100%;</code></td>
+<td>Is the parent providing a definite available dimension?</td>
+</tr>
+<tr>
+<td>Bounded size</td>
+<td><code dir="auto">max-width: 110mm;</code></td>
+<td>Should it grow up to a measure but remain flexible below it?</td>
+</tr>
+<tr>
+<td>Page-context size</td>
+<td><code dir="auto">height: var(--mop-page-inner-height);</code></td>
+<td>Should it match the usable physical page area?</td>
+</tr>
+</tbody>
+</table>
+<p>In the visual vocabulary, <strong>Fixed</strong> retains a declared dimension, <strong>Hug</strong> follows the content, and <strong>Fill</strong> uses space offered by the parent. Fill needs an available parent size; a percentage cannot create a definite size by itself. Constraints and parent-owned Grid placement control how a child relates to its container. They do not replace page pagination.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="pagination-flow-page-and-spread">Pagination: Flow, Page and Spread</h2><a class="sl-anchor-link" href="#pagination-flow-page-and-spread"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Pagination: Flow, Page and Spread”</span></a></div>
+<p>Pagination and layout are separate decisions:</p>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Surface</th>
+<th>Use for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Flow</strong></td>
+<td>Ordinary CSS pagination</td>
+<td>Essays and content whose length can change.</td>
+</tr>
+<tr>
+<td><strong>Page</strong></td>
+<td>An explicit page unit with a named page type</td>
+<td>A designed page that should begin as a page.</td>
+</tr>
+<tr>
+<td><strong>Spread</strong></td>
+<td>A continuous two-page composition</td>
+<td>An image, plan or diagram that must relate across the fold.</td>
+</tr>
+</tbody>
+</table>
+<p>Example page rules for a landscape plate and a portrait reading page:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="css"><code><div class="ec-line"><div class="code"><span style="--0:#A0A0A0;--1:#CA212D">@page</span><span style="--0:#FFFFFF;--1:#1F2328"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#0550AE">size</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span><span style="--0:#A0A0A0">A4 </span></span><span style="--0:#FFC799;--1:#0550AE">portrait</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#0550AE">margin</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">15</span><span style="--0:#FFC799;--1:#CA212D">mm</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div><div class="ec-line"><div class="code">
+</div></div><div class="ec-line"><div class="code"><span style="--0:#A0A0A0;--1:#CA212D">@page</span><span style="--0:#FFFFFF;--1:#1F2328"> plate {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#0550AE">size</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span><span style="--0:#A0A0A0">A4 </span></span><span style="--0:#FFC799;--1:#0550AE">landscape</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#0550AE">margin</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">15</span><span style="--0:#FFC799;--1:#CA212D">mm</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#953800">--mop-columns</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">12</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#953800">--mop-column-gap</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#FFC799;--1:#0550AE">3</span><span style="--0:#FFC799;--1:#CA212D">mm</span><span style="--0:#FFFFFF;--1:#1F2328">;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div><div class="ec-line"><div class="code">
+</div></div><div class="ec-line"><div class="code"><span style="--0:#FFC799;--1:#0550AE">.plate-page</span><span style="--0:#FFFFFF;--1:#1F2328"> {</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--0:#FFFFFF">  </span></span><span style="--0:#FFFFFF;--1:#0550AE">page</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">:</span><span style="--0:#FFFFFF"> </span><span style="--0:#A0A0A0">plate</span><span style="--0:#FFFFFF">;</span></span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="@page {  size: A4 portrait;  margin: 15mm;}@page plate {  size: A4 landscape;  margin: 15mm;  --mop-columns: 12;  --mop-column-gap: 3mm;}.plate-page {  page: plate;}"><div></div></button></div></figure></div>
+<p>Named page context affects the page geometry variables inside the assigned content. The physical page selectors <code dir="auto">:first</code>, <code dir="auto">:left</code> and <code dir="auto">:right</code> are resolved after pagination; their parity-specific overrides are not reflected in page-context variables. Nested explicit Page/Spread composition is rendered as flow content and reports a warning. A spread still exports as two physical pages. Inspect page order and fold alignment in the PDF.</p>
+<p>For page numbers, running matter, generated contents and linked page references, see <a href="/publisher/advanced/page-furniture/">Page numbers, running matter and cross-references</a>.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="liquid-structured-content-and-scope">Liquid, structured content and scope</h2><a class="sl-anchor-link" href="#liquid-structured-content-and-scope"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Liquid, structured content and scope”</span></a></div>
+<p>Liquid can place values, branch on them and repeat structured content. Property values are available by name inside a component template. A Markdown collection is exposed as <code dir="auto">file.chapters</code>, with each item including a title and converted HTML:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="liquid"><code><div class="ec-line"><div class="code"><span style="--1:#1F2328"><span style="--0:#A0A0A0">{%</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#A0A0A0;--1:#CA212D">for</span><span style="--0:#FFFFFF;--1:#1F2328"> chapter </span><span style="--0:#A0A0A0;--1:#CA212D">in</span><span style="--1:#1F2328"><span style="--0:#FFFFFF"> file.chapters </span><span style="--0:#A0A0A0">%}</span></span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--1:#1F2328">  </span></span><span style="--0:#A0A0A0;--1:#1F2328">&lt;</span><span style="--0:#FFC799;--1:#116329">article</span><span style="--0:#FFFFFF;--1:#1F2328"> </span><span style="--0:#A0A0A0;--1:#0550AE">id</span><span style="--0:#FFFFFF;--1:#1F2328">=</span><span style="--1:#0A3069"><span style="--0:#99FFE4">"chapter-</span><span style="--0:#A0A0A0">{{</span><span style="--0:#99FFE4"> </span></span><span style="--0:#A0A0A0;--1:#0550AE">forloop</span><span style="--0:#99FFE4;--1:#0A3069">.</span><span style="--0:#FFFFFF;--1:#1F2328">index</span><span style="--1:#0A3069"><span style="--0:#99FFE4"> </span><span style="--0:#A0A0A0">}}</span><span style="--0:#99FFE4">"</span></span><span style="--0:#A0A0A0;--1:#1F2328">&gt;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--1:#1F2328">    </span></span><span style="--0:#A0A0A0;--1:#1F2328">&lt;</span><span style="--0:#FFC799;--1:#116329">h1</span><span style="--1:#1F2328"><span style="--0:#A0A0A0">&gt;{{</span><span style="--0:#FFFFFF"> chapter.title | </span></span><span style="--0:#FFC799;--1:#0550AE">escape</span><span style="--1:#1F2328"><span style="--0:#FFFFFF"> </span><span style="--0:#A0A0A0">}}&lt;/</span></span><span style="--0:#FFC799;--1:#116329">h1</span><span style="--0:#A0A0A0;--1:#1F2328">&gt;</span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--1:#1F2328">    </span></span><span style="--0:#A0A0A0;--1:#1F2328">{{</span><span style="--0:#FFFFFF;--1:#1F2328"> chapter.html | </span><span style="--0:#FFC799;--1:#0550AE">raw</span><span style="--1:#1F2328"><span style="--0:#FFFFFF"> </span><span style="--0:#A0A0A0">}}</span></span></div></div><div class="ec-line"><div class="code"><span class="indent"><span style="--1:#1F2328">  </span></span><span style="--0:#A0A0A0;--1:#1F2328">&lt;/</span><span style="--0:#FFC799;--1:#116329">article</span><span style="--0:#A0A0A0;--1:#1F2328">&gt;</span></div></div><div class="ec-line"><div class="code"><span style="--1:#1F2328"><span style="--0:#A0A0A0">{%</span><span style="--0:#FFFFFF"> </span></span><span style="--0:#A0A0A0;--1:#CA212D">endfor</span><span style="--1:#1F2328"><span style="--0:#FFFFFF"> </span><span style="--0:#A0A0A0">%}</span></span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="{% for chapter in file.chapters %}  <article id=&quot;chapter-{{ forloop.index }}&quot;>    <h1>{{ chapter.title | escape }}</h1>    {{ chapter.html | raw }}  </article>{% endfor %}"><div></div></button></div></figure></div>
+<p>Use <code dir="auto">escape</code> for text values. <code dir="auto">raw</code> emits markup as markup; reserve it for known HTML such as the adapter-converted <code dir="auto">chapter.html</code>, not arbitrary external strings. <code dir="auto">forloop.index</code> starts at 1. A component’s main supplies shared template and property defaults; an instance supplies its values, bindings, slots and local overrides. Use a binding only when a value should come from the current content context or the document root rather than being typed into every instance.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="component-property-types-exposures-and-bindings">Component property types, exposures and bindings</h2><a class="sl-anchor-link" href="#component-property-types-exposures-and-bindings"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Component property types, exposures and bindings”</span></a></div>
+<p>A component property declares a named value on a main. Its <code dir="auto">kind</code> selects the value shape and editor. The supported serialized kinds are <code dir="auto">text</code>, <code dir="auto">multiline</code>, <code dir="auto">number</code>, <code dir="auto">boolean</code>, <code dir="auto">binding</code>, <code dir="auto">localized</code>, <code dir="auto">asset</code>, <code dir="auto">richText</code>, <code dir="auto">select</code>, <code dir="auto">multiSelect</code> and <code dir="auto">color</code>:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="json"><code><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">{</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#FFC799;--1:#116329">"name"</span><span style="--0:#FFFFFF;--1:#1F2328">: </span><span style="--0:#99FFE4;--1:#0A3069">"summary"</span><span style="--0:#FFFFFF;--1:#1F2328">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#FFC799;--1:#116329">"label"</span><span style="--0:#FFFFFF;--1:#1F2328">: </span><span style="--0:#99FFE4;--1:#0A3069">"Project summary"</span><span style="--0:#FFFFFF;--1:#1F2328">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#FFC799;--1:#116329">"kind"</span><span style="--0:#FFFFFF;--1:#1F2328">: </span><span style="--0:#99FFE4;--1:#0A3069">"multiline"</span><span style="--0:#FFFFFF;--1:#1F2328">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#FFC799;--1:#116329">"defaultValue"</span><span style="--0:#FFFFFF;--1:#1F2328">: </span><span style="--0:#99FFE4;--1:#0A3069">"A sheltered place along the western path."</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="{  &quot;name&quot;: &quot;summary&quot;,  &quot;label&quot;: &quot;Project summary&quot;,  &quot;kind&quot;: &quot;multiline&quot;,  &quot;defaultValue&quot;: &quot;A sheltered place along the western path.&quot;}"><div></div></button></div></figure></div>
+<p>Use <code dir="auto">text</code> for a short value and <code dir="auto">multiline</code> for a longer plain-text value. <code dir="auto">richText</code> stores markup; <code dir="auto">asset</code> identifies a registered asset; <code dir="auto">select</code> and <code dir="auto">multiSelect</code> use option values; <code dir="auto">localized</code> stores a map from language codes to strings; <code dir="auto">binding</code> stores a data path. <code dir="auto">number</code>, <code dir="auto">boolean</code> and <code dir="auto">color</code> store their corresponding values. A property can also set <code dir="auto">authorVisible</code> to <code dir="auto">false</code> when authors should not edit it at each placement. Keep an authored default on the main so the component remains meaningful before an instance is customized.</p>
+<p>An exposed property projects a nested authored element value onto the main’s property surface. The source element must have a stable <code dir="auto">id</code>; the <code dir="auto">property</code> names the projected value:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="json"><code><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">{</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#FFC799;--1:#116329">"name"</span><span style="--0:#FFFFFF;--1:#1F2328">: </span><span style="--0:#99FFE4;--1:#0A3069">"heading"</span><span style="--0:#FFFFFF;--1:#1F2328">,</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#FFC799;--1:#116329">"source"</span><span style="--0:#FFFFFF;--1:#1F2328">: { </span><span style="--0:#FFC799;--1:#116329">"element"</span><span style="--0:#FFFFFF;--1:#1F2328">: </span><span style="--0:#99FFE4;--1:#0A3069">"project-title"</span><span style="--0:#FFFFFF;--1:#1F2328">, </span><span style="--0:#FFC799;--1:#116329">"property"</span><span style="--0:#FFFFFF;--1:#1F2328">: </span><span style="--0:#99FFE4;--1:#0A3069">"text"</span><span style="--0:#FFFFFF;--1:#1F2328"> }</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="{  &quot;name&quot;: &quot;heading&quot;,  &quot;source&quot;: { &quot;element&quot;: &quot;project-title&quot;, &quot;property&quot;: &quot;text&quot; }}"><div></div></button></div></figure></div>
+<p>The identifier <code dir="auto">project-title</code> must match an element in the main’s Liquid template, for example <code dir="auto">&lt;h2 id="project-title"&gt;…&lt;/h2&gt;</code>. This projection does not create a second stored value; it makes the nested value addressable through the main. Use component property declarations for template values such as <code dir="auto">{{ title }}</code> and an exposed property when the value belongs directly to a nested HTML element.</p>
+<p>A binding stores a scope and a sequence of path segments. <code dir="auto">current</code> reads from the current repeated item; <code dir="auto">root</code> reads from the document-level data object:</p>
+<div class="expressive-code"><figure class="frame not-content"><figcaption class="header"></figcaption><pre data-language="json"><code><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">{</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#FFC799;--1:#116329">"title"</span><span style="--0:#FFFFFF;--1:#1F2328">: { </span><span style="--0:#FFC799;--1:#116329">"scope"</span><span style="--0:#FFFFFF;--1:#1F2328">: </span><span style="--0:#99FFE4;--1:#0A3069">"current"</span><span style="--0:#FFFFFF;--1:#1F2328">, </span><span style="--0:#FFC799;--1:#116329">"path"</span><span style="--0:#FFFFFF;--1:#1F2328">: [</span><span style="--0:#99FFE4;--1:#0A3069">"title"</span><span style="--0:#FFFFFF;--1:#1F2328">] },</span></div></div><div class="ec-line"><div class="code"><span class="indent">  </span><span style="--0:#FFC799;--1:#116329">"place"</span><span style="--0:#FFFFFF;--1:#1F2328">: { </span><span style="--0:#FFC799;--1:#116329">"scope"</span><span style="--0:#FFFFFF;--1:#1F2328">: </span><span style="--0:#99FFE4;--1:#0A3069">"root"</span><span style="--0:#FFFFFF;--1:#1F2328">, </span><span style="--0:#FFC799;--1:#116329">"path"</span><span style="--0:#FFFFFF;--1:#1F2328">: [</span><span style="--0:#99FFE4;--1:#0A3069">"projects"</span><span style="--0:#FFFFFF;--1:#1F2328">, </span><span style="--0:#99FFE4;--1:#0A3069">"inlet"</span><span style="--0:#FFFFFF;--1:#1F2328">, </span><span style="--0:#99FFE4;--1:#0A3069">"place"</span><span style="--0:#FFFFFF;--1:#1F2328">] }</span></div></div><div class="ec-line"><div class="code"><span style="--0:#FFFFFF;--1:#1F2328">}</span></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="{  &quot;title&quot;: { &quot;scope&quot;: &quot;current&quot;, &quot;path&quot;: [&quot;title&quot;] },  &quot;place&quot;: { &quot;scope&quot;: &quot;root&quot;, &quot;path&quot;: [&quot;projects&quot;, &quot;inlet&quot;, &quot;place&quot;] }}"><div></div></button></div></figure></div>
+<p>These are JSON values for a component placement’s property bindings. A binding resolves data at composition time; it does not turn the source into editable copy. When a placed instance has a local value for a property, that value overrides the main default for that placement. Reset the instance value to resume following the main.</p>
+<p>CSS scope follows the selected authoring owner: global publication CSS, component-main CSS, ordinary element CSS, or one instance occurrence. Publisher keeps these as separate sources and scopes component styles to avoid leaking into sibling instances. Edit a rule in the narrowest source that should own it; put a repeated system-wide rule in the global stylesheet and a component-specific rule beside that main. See <a href="/publisher/working-with-content/content-and-design/">Content and design</a> and the <a href="#scoped-css-ownership">scoped CSS reference</a>.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="scoped-css-ownership">Scoped CSS ownership</h2><a class="sl-anchor-link" href="#scoped-css-ownership"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Scoped CSS ownership”</span></a></div>
+<table>
+<thead>
+<tr>
+<th>Style source</th>
+<th>Scope</th>
+<th>Example use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Publication stylesheet</td>
+<td>Entire publication</td>
+<td><code dir="auto">@page</code>, type scale, shared page rules</td>
+</tr>
+<tr>
+<td>Main component CSS</td>
+<td>Every instance of that component</td>
+<td>Project-note title and spacing</td>
+</tr>
+<tr>
+<td>Ordinary element CSS</td>
+<td>One authored element and its descendants</td>
+<td>One particular pull quote</td>
+</tr>
+<tr>
+<td>Instance CSS</td>
+<td>One placed occurrence</td>
+<td>One project note with a local exception</td>
+</tr>
+</tbody>
+</table>
+<p>Publisher stores contextual CSS separately from the publication stylesheet. Editing a selected element’s CSS does not change its HTML source or a sibling’s style. Component scope boundaries prevent a main’s declarations from leaking into nested components or adjacent instances. For a rule expected to follow an instance, edit that instance’s styling context; for a rule expected to travel with every use, edit the main.</p>
+<div class="sl-heading-wrapper level-h2"><h2 id="search-terms">Search terms</h2><a class="sl-anchor-link" href="#search-terms"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore>Section titled “Search terms”</span></a></div>
+<p>Search <code dir="auto">Tailwind v4</code>, <code dir="auto">@theme static</code>, <code dir="auto">--color-ink</code>, <code dir="auto">font-body</code>, <code dir="auto">type-step-*</code>, <code dir="auto">h-page-inner</code>, <strong>Fixed</strong>, <strong>Hug</strong>, <strong>Fill</strong>, <strong>Flow</strong>, <strong>Page</strong>, <strong>Spread</strong>, <code dir="auto">forloop.index</code>, <code dir="auto">file.chapters</code>, <code dir="auto">chapter.html | raw</code>, <code dir="auto">property_multiline</code>, <code dir="auto">exposedProperties</code>, <code dir="auto">scope: current</code>, <strong>scoped CSS</strong>, or <strong>instance override</strong>. For every Publisher-specific page variable and utility, use the <a href="/publisher/reference/page-geometry/">page geometry reference</a>.</p></div><footer class="sl-flex" data-astro-cid-ddtxxk7k><div class="meta sl-flex" data-astro-cid-ddtxxk7k></div><div class="pagination-links print:hidden" data-astro-cid-bqr5mxv2><a class="prev" href="/publisher/reference/page-geometry/" rel="prev" data-astro-cid-bqr5mxv2><svg data-astro-cid-bqr5mxv2="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17 11H9.41l3.3-3.29a1.004 1.004 0 1 0-1.42-1.42l-5 5a1 1 0 0 0-.21.33 1 1 0 0 0 0 .76 1 1 0 0 0 .21.33l5 5a1.002 1.002 0 0 0 1.639-.325 1 1 0 0 0-.219-1.095L9.41 13H17a1 1 0 0 0 0-2Z"/></svg>Page geometry variables and utilities</a><a class="next" href="/publisher/advanced/page-furniture/" rel="next" data-astro-cid-bqr5mxv2>Page numbers and running matter<svg data-astro-cid-bqr5mxv2="true" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1em;" data-astro-cid-hkc32dio><path d="M17.92 11.62a1.001 1.001 0 0 0-.21-.33l-5-5a1.003 1.003 0 1 0-1.42 1.42l3.3 3.29H7a1 1 0 0 0 0 2h7.59l-3.3 3.29a1.002 1.002 0 0 0 .325 1.639 1 1 0 0 0 1.095-.219l5-5a1 1 0 0 0 .21-.33 1 1 0 0 0 0-.76Z"/></svg></a></div></footer></div></div></main></div></div></div></div></body></html>
